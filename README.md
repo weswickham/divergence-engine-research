@@ -38,6 +38,21 @@ The research examines three evidence streams:
 
 ---
 
+## Custom GPT Instruction Archive — November 2026
+
+In preparation for the retirement of the Custom GPT platform, 16 historical instruction sets were archived as individual Markdown files. The three principal experimental builds (v0.49.4, v0.49.5 and v0.49.6) were verified against the original Custom GPT instructions.
+
+The additional archival materials include:
+
+- [Historical instruction sets](instructions/historical/)
+- [Version inventory and verification record](version-history/version-inventory.md)
+- [Custom GPT platform record](version-history/gpt-platform-record.md)
+- [Updated development history](version-history/divergence_engine_version_history.md)
+
+These materials supplement the existing research archive and document the development and preservation of the original Custom GPT implementation.
+
+---
+
 ## Repository Structure
 
 ```
