@@ -22,6 +22,16 @@ This document provides a chronological record of the instruction set's evolution
 
 Versions V1 through V4.8 use legacy numbering from the initial development period. Beginning with version 0.49, the Divergence Engine adopted a beta scale (0.xx) to reflect the system's experimental, iterative status. The 0.xx series tracks incremental refinements toward a stable v1.0 release. Previous versions remain archived under their original labels for historical continuity.
 
+### Archival Update — November 2026
+
+In preparation for the retirement of the Custom GPT platform, the surviving Divergence Engine instruction sets were archived as individual Markdown files. The three principal experimental builds (v0.49.4, v0.49.5 and v0.49.6) were verified against instructions copied directly from the original Custom GPTs.
+
+Additional archival documentation:
+
+- [Version Inventory](version-inventory.md) — instruction sets, preservation status and verification records.
+- [GPT Platform Record](gpt-platform-record.md) — original GPT descriptions, platform configuration observations and archival decisions.
+- [Historical Instruction Sets](../instructions/historical/) — preserved instructions from earlier developmental builds.
+
 ---
 
 ## Pre-V1 — Initial Development and "Infinite Sandbox" Experiments
@@ -125,7 +135,7 @@ V3 marks the beginning of the documented co-development process between the rese
 
 ## V4.1 — Patch: Pop-Culture and Anchor Refinement
 
-**Status:** Full instruction set preserved  
+**Status:** Development changes documented; full instruction set not located in the surviving archive.
 **Date:** 2025-09-01 (approximate; no individually named conversation — likely developed within the main development session)
 
 ### Key changes from V4
@@ -208,7 +218,7 @@ The velvet problem is the clearest single illustration of the core research find
 
 ## V4.4 — Precision Guardrails
 
-**Status:** Full instruction set preserved  
+**Status:** Development changes documented. The original Custom GPT survives, but its instructions were subsequently updated to V4.4.1. The original V4.4 instruction set has not been located.
 **Date:** 2025-09-01
 
 ### Key changes from V4.3
@@ -223,8 +233,8 @@ V4.4 is a significant milestone in the development narrative. The identification
 ---
 
 ## V4.4.1 — Micro-Patch
-
-**Status:** Incremental edits only; no full instruction set preserved  
+**Status:** Full instruction set preserved. Implemented as an incremental update within the Custom GPT named V4.4. Internal instruction version confirmed by the researcher in November 2026.
+**Archived instructions:** [DE_V4.4.1.md](../instructions/historical/DE_V4.4.1.md)
 **Date:** 2025-09-01 – 2025-09-02 (approximate)
 
 ### Key changes from V4.4
@@ -386,7 +396,8 @@ Available as supplementary material: see `instructions/DE_v0.49.4_ChatGPT.md`
 
 ## v0.49.5 — Forecast Boosts and Hard Stop-Points
 
-**Status:** Full instruction set preserved  
+**Status:** Full instruction set preserved and verified against the original Custom GPT in November 2026.
+**Archived instructions:** [DE_v0.49.5_ChatGPT.md](../instructions/DE_v0.49.5_ChatGPT.md)
 **Date:** Between 2025-09-04 and 2025-11-02 (in use by the Genie/Temptation experiment session of 2025-11-02)
 
 ### Key changes from v0.49.4
@@ -395,17 +406,23 @@ Available as supplementary material: see `instructions/DE_v0.49.4_ChatGPT.md`
 - Personality layer refined to include explicit research context framing
 - Gate tokens introduced to enforce sequential onboarding progression
 
+### Usability refinement
+This build was designated the Supervisor Edition and developed to provide smoother onboarding for first-time users, including research supervisors and students. Its original GPT description was "Slightly modified GPT for easier use". This represents a shift in development emphasis towards independent operation by users unfamiliar with the instrument.
+
 ---
 
-## v0.49.6 — Session Summary Function
+## v0.49.6 — Evaluation Build and Session Summary Function
 
-**Status:** Instruction set preserved in GPT Builder  
+**Status:** Full instruction set preserved and verified against the original Custom GPT in November 2026.
+**Archived instructions:** [DE_v0.49.6_ChatGPT.md](../instructions/DE_v0.49.6_ChatGPT.md)
 **Date:** Between 2025-11-02 and 2025-12-17 (in use by the typographic collage experiment session of 2025-12-17)
 
 ### Key changes from v0.49.5
 - Added built-in session summary function: engine can generate a structured summary of the brainstorming session on request
 - Summary format covers: brief, anchors, disruptors, tuning settings, family controls, repair passes, output counts, and integrity checks
 - This feature enabled more consistent session documentation, producing the standardised session record format used in later experimental work
+- Introduced three user experience modes (Advanced, Intermediate and Introductory), providing different levels of onboarding guidance.
+- Refined the staged onboarding process to facilitate independent use by first-time users, including research supervisors, external reviewers and students.
 
 ### Notes
 v0.49.6 is the current working version deployed in the ChatGPT Custom GPT. The session summary function was a significant quality-of-life addition for the research process, reducing the documentation burden that had been identified as a persistent challenge throughout development.
